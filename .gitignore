@@ -1,0 +1,4 @@
+admin/config/config.php
+backend/vendor/
+node_modules/
+.env

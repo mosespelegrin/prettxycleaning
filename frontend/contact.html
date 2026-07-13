@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - PrettyClean TX</title>
+    <meta
+      name="description"
+      content="Contact Prettyz Cleaning Services for reliable and affordable cleaning services"
+    />
+    <link rel="stylesheet" href="../css/contact.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style></style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="brand">
+          <img src="assets/prettyz-logo.png" alt="Prettyz logo" class="logo" />
+        </a>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="testimonial.html">Testimonials</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- MOBILE MENU OVERLAY -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+
+    <!-- MOBILE MENU PANEL -->
+    <div class="mobile-menu-panel" id="mobileMenuPanel">
+      <button class="mobile-menu-close" id="mobileMenuClose">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <div class="mobile-menu-header">
+        <h1 class="mobile-menu-title">Pretty Cleaning</h1>
+        <p class="mobile-menu-subtitle">Your Trusted Cleaning Partner</p>
+      </div>
+
+      <div class="mobile-menu-content">
+        <p class="mobile-menu-description">
+          Welcome to Prettyz Cleaning Services, where we transform your space
+          into a spotless sanctuary with care and precision.
+        </p>
+
+        <hr class="mobile-menu-divider" />
+
+        <nav class="mobile-menu-nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="testimonial.html">Testimonials</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </nav>
+
+        <hr class="mobile-menu-divider" />
+
+        <div class="mobile-menu-actions">
+          <a href="#contact" class="mobile-menu-btn-primary"
+            >Get Free Estimate</a
+          >
+          <a href="tel:+2533067726" class="mobile-menu-btn-secondary"
+            >Call Us Now</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT SECTION -->
+    <main>
+      <section id="contact" class="contact-section">
+        <h1>Contact Us Today</h1>
+        <hr />
+
+        <!-- Shopping Cart -->
+        <div class="cart-section">
+          <div class="cart-header">
+            <h2>Your Selected Services</h2>
+            <div class="cart-summary">
+              <span id="cart-count">0 items</span>
+              <span id="cart-total">$0.00</span>
+              <button id="view-cart-btn" class="btn primary">View Cart</button>
+            </div>
+          </div>
+          <div id="cart-items" class="cart-items">
+            <!-- Cart items will be added here dynamically -->
+          </div>
+        </div>
+<!-- Service Categories -->
+        <div class="service-categories">
+          <button class="category-btn active" data-category="all">All Services</button>
+          <button class="category-btn" data-category="residential">Residential</button>
+          <button class="category-btn" data-category="commercial">Commercial</button>
+          <button class="category-btn" data-category="specialty">Specialty Services</button>
+        </div>
+
+        <!-- Services Grid -->
+        <div class="services-grid">
+          <!-- Regular house cleaning (service_id = 1) -->
+          <div class="service-card" data-category="residential">
+            <div class="service-image"><img src="assets/regular_house.jpeg" alt="Regular house cleaning" /></div>
+            <div class="service-content">
+              <h3>Regular house cleaning</h3>
+              <p>Basic cleaning of home</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <span class="price">$0.00</span>
+                  <span class="duration">1.5 hrs</span>
+                </div>
+                <button
+                  class="btn primary add-to-cart"
+                  data-service-id="1"
+                  data-service="Regular house cleaning"
+                  data-price="0.00"
+                  data-duration="1.5"
+                >
+                  BOOK
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Deep Cleaning (service_id = 2) -->
+          <div class="service-card" data-category="residential">
+            <div class="service-image"><img src="assets/insidecleaning.jpeg" alt="Deep Cleaning" /></div>
+            <div class="service-content">
+              <h3>Deep Cleaning Service</h3>
+              <p>Thorough cleaning of your entire home including hard-to-reach areas.</p>
+              <ul class="service-features">
+                <li>Kitchen deep clean (inside appliances)</li>
+                <li>Bathroom sanitization</li>
+                <li>Baseboards, walls, and doors</li>
+                <li>Window and glass cleaning</li>
+              </ul>
+              <div class="service-footer">
+                <div class="service-price">
+                  <span class="price">$200.00</span>
+                  <span class="duration">3 hrs</span>
+                </div>
+                <button
+                  class="btn primary add-to-cart"
+                  data-service-id="2"
+                  data-service="Deep Cleaning"
+                  data-price="200.00"
+                  data-duration="3"
+                >
+                  BOOK
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Office Cleaning (service_id = 3) -->
+          <div class="service-card" data-category="commercial">
+            <div class="service-image"><img src="assets/office cleaning.jpeg" alt="Office Cleaning" /></div>
+            <div class="service-content">
+              <h3>Office Cleaning</h3>
+              <p>Professional cleaning services for offices and workspaces.</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <span class="price">$180.00</span>
+                  <span class="duration">2.5 hrs</span>
+                </div>
+                <button
+                  class="btn primary add-to-cart"
+                  data-service-id="3"
+                  data-service="Office Cleaning"
+                  data-price="180.00"
+                  data-duration="2.5"
+                >
+                  BOOK
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pay-By-The-Hour (service_id = 4) -->
+          <div class="service-card" data-category="specialty">
+            <div class="service-image"><img src="assets/toilet.jpeg" alt="Pay-By-The-Hour Cleaning" /></div>
+            <div class="service-content">
+              <h3>NEW PAY-BY-THE-HOUR CLEANING SERVICE!</h3>
+              <p>We now offer Pay-By-The-Hour Cleaning.</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <span class="price">$150.00</span>
+                  <span class="duration">2 hrs</span>
+                </div>
+                <button
+                  class="btn primary add-to-cart"
+                  data-service-id="4"
+                  data-service="Pay-By-The-Hour"
+                  data-price="150.00"
+                  data-duration="2"
+                >
+                  BOOK
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Prepaid Booking (service_id = 5) -->
+          <div class="service-card" data-category="specialty">
+            <div class="service-image"><img src="assets/homeclean.jpeg" alt="Prepaid Booking" /></div>
+            <div class="service-content">
+              <h3>Prepaid Booking - Recurring Clients Only</h3>
+              <p>Schedule here after payment via invoice.</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <span class="price">$0.00</span>
+                  <span class="duration">2.5 hrs</span>
+                </div>
+                <button
+                  class="btn primary add-to-cart"
+                  data-service-id="5"
+                  data-service="Prepaid Booking - Recurring Clients Only"
+                  data-price="0.00"
+                  data-duration="2.5"
+                >
+                  BOOK
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Standard House Cleaning (service_id = 6) -->
+          <div class="service-card" data-category="residential">
+            <div class="service-image"><img src="assets/house cleaning.jpeg" alt="Standard House Cleaning" /></div>
+            <div class="service-content">
+              <h3>Standard House Cleaning</h3>
+              <p>Complete cleaning service including dusting, sweeping, mopping, and vacuuming.</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <span class="price">$120.00</span>
+                  <span class="duration">2 hrs</span>
+                </div>
+                <button
+                  class="btn primary add-to-cart"
+                  data-service-id="6"
+                  data-service="Standard House Cleaning"
+                  data-price="120.00"
+                  data-duration="2"
+                >
+                  BOOK
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Move-in / Move-out Cleaning (service_id = 7) -->
+          <div class="service-card" data-category="residential">
+            <div class="service-image"><img src="assets/moving in out.jpeg" alt="Move-in/Move-out Cleaning" /></div>
+            <div class="service-content">
+              <h3>Move-in / Move-out Cleaning</h3>
+              <p>Comprehensive cleaning for transitions between homes.</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <span class="price">$250.00</span>
+                  <span class="duration">4 hrs</span>
+                </div>
+                <button
+                  class="btn primary add-to-cart"
+                  data-service-id="7"
+                  data-service="Move-in / Move-out Cleaning"
+                  data-price="250.00"
+                  data-duration="4"
+                >
+                  BOOK
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Window and Glass Cleaning (service_id = 8) -->
+          <div class="service-card" data-category="residential">
+            <div class="service-image"><img src="assets/window cleaning.jpeg" alt="Window Cleaning" /></div>
+            <div class="service-content">
+              <h3>Window and Glass Cleaning</h3>
+              <p>Add sparkling clean windows to any service.</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <span class="price">$50.00</span>
+                  <span class="duration">0.5 hrs</span>
+                </div>
+                <button
+                  class="btn primary add-to-cart"
+                  data-service-id="8"
+                  data-service="Window and Glass Cleaning"
+                  data-price="50.00"
+                  data-duration="0.5"
+                >
+                  ADD
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carpet and Upholstery Cleaning (service_id = 9) -->
+          <div class="service-card" data-category="residential">
+            <div class="service-image"><img src="assets/carpert cleaning.jpeg" alt="Carpet Cleaning" /></div>
+            <div class="service-content">
+              <h3>Carpet and Upholstery Cleaning</h3>
+              <p>Professional cleaning for carpets and furniture.</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <span class="price">$80.00</span>
+                  <span class="duration">1 hr</span>
+                </div>
+                <button
+                  class="btn primary add-to-cart"
+                  data-service-id="9"
+                  data-service="Carpet and Upholstery Cleaning"
+                  data-price="80.00"
+                  data-duration="1"
+                >
+                  BOOK
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Restaurant and Café Cleaning (service_id = 10) -->
+          <div class="service-card" data-category="commercial">
+            <div class="service-image"><img src="assets/restaurant cleaning.jpeg" alt="Restaurant Cleaning" /></div>
+            <div class="service-content">
+              <h3>Restaurant and Café Cleaning</h3>
+              <p>Specialized cleaning for food service establishments.</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <span class="price">$300.00</span>
+                  <span class="duration">4 hrs</span>
+                </div>
+                <button
+                  class="btn primary add-to-cart"
+                  data-service-id="10"
+                  data-service="Restaurant and Café Cleaning"
+                  data-price="300.00"
+                  data-duration="4"
+                >
+                  BOOK
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Medical Facility Cleaning (service_id = 11) -->
+          <div class="service-card" data-category="commercial">
+            <div class="service-image"><img src="assets/medical cleaning.jpeg" alt="Medical Facility Cleaning" /></div>
+            <div class="service-content">
+              <h3>Medical Facility Cleaning</h3>
+              <p>Sanitization services for healthcare facilities.</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <span class="price">$350.00</span>
+                  <span class="duration">5 hrs</span>
+                </div>
+                <button
+                  class="btn primary add-to-cart"
+                  data-service-id="11"
+                  data-service="Medical Facility Cleaning"
+                  data-price="350.00"
+                  data-duration="5"
+                >
+                  BOOK
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Professional Floor Care (service_id = 12) -->
+          <div class="service-card" data-category="commercial">
+            <div class="service-image"><img src="assets/carpet cleaning.jpeg" alt="Floor Care" /></div>
+            <div class="service-content">
+              <h3>Professional Floor Care</h3>
+              <p>Specialized floor maintenance services.</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <span class="price">$200.00</span>
+                  <span class="duration">3 hrs</span>
+                </div>
+                <button
+                  class="btn primary add-to-cart"
+                  data-service-id="12"
+                  data-service="Professional Floor Care"
+                  data-price="200.00"
+                  data-duration="3"
+                >
+                  BOOK
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Spring Cleaning Special (service_id = 13) -->
+          <div class="service-card" data-category="specialty">
+            <div class="service-image"><img src="assets/spring care cleaning.jpeg" alt="Spring Special" /></div>
+            <div class="service-content">
+              <h3>Spring Cleaning Special</h3>
+              <p>Limited time offer! Get your home ready for spring with our special package.</p>
+              <div class="service-footer">
+                <div class="service-price">
+                  <span class="price">$175.00</span>
+                  <span class="duration">3 hrs</span>
+                </div>
+                <button
+                  class="btn primary add-to-cart"
+                  data-service-id="13"
+                  data-service="Spring Cleaning Special"
+                  data-price="175.00"
+                  data-duration="3"
+                >
+                  BOOK
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div> <!-- /services-grid -->
+
+            <!-- Contact Form -->
+            <form class="contact-form" id="contact-form" action="#" method="post">
+              <input id="user_name" type="text" placeholder="Name" required />
+              <input id="user_email" type="email" placeholder="Email*" required />
+              <input id="user_phone" type="tel" placeholder="Phone" required />
+              <input type="text" name="address" id="address" placeholder="address of the residence">
+              <input type="datetime-local" name="preferred_contact_time" id="preferred_contact_time" placeholder="What time and date do you prefer to be contacted by us?">
+              <textarea id="interested_in" placeholder="I'm interested in"></textarea>
+              <textarea id="notes" placeholder="Other notes"></textarea>
+              <button id="submit-booking" type="submit" class="btn primary">Send Message</button>
+            </form>
+
+      </section>
+    </main>
+
+    <!-- Cart Panel -->
+    <div id="cart-panel" class="cart-panel" aria-hidden="true">
+      <div class="cart-header">
+        <h3>Your Cart</h3>
+        <button id="close-cart" class="btn">Close</button>
+      </div>
+      <div id="cart-items"></div>
+      <div class="cart-footer">
+        <div>
+          <strong>Total:</strong> <span id="cart-total">$0.00</span>
+        </div>
+        <div>
+          <button id="checkout-now" class="btn primary">Checkout</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <hr />
+      <div class="footer-top">
+        <a href="#">Privacy Policy</a> | <a href="#">Terms and Conditions</a>
+      </div>
+      <p>&copy; 2025 Prettyz Cleaning Services</p>
+    </footer>
+
+    <!-- JS: Mobile Menu + Cart + Booking submit -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        // UI elements
+        const viewCartBtn = document.getElementById("view-cart-btn");
+        const cartPanel = document.getElementById("cart-panel");
+        const closeCartBtn = document.getElementById("close-cart");
+        const cartItemsEl = document.getElementById("cart-items");
+        const cartCountEl = document.getElementById("cart-count");
+        const cartTotalEl = document.getElementById("cart-total");
+        const checkoutNowBtn = document.getElementById("checkout-now");
+        const contactForm = document.getElementById("contact-form");
+
+        // Category filtering
+        document.querySelectorAll(".category-btn").forEach((button) => {
+          button.addEventListener("click", function () {
+            document.querySelectorAll(".category-btn").forEach((b) => b.classList.remove("active"));
+            this.classList.add("active");
+            const category = this.getAttribute("data-category");
+            document.querySelectorAll(".service-card").forEach((card) => {
+              if (category === "all" || card.getAttribute("data-category") === category) {
+                card.style.display = "block";
+              } else {
+                card.style.display = "none";
+              }
+            });
+          });
+        });
+
+        // Cart state
+        let cart = [];
+
+        function updateCartUI() {
+          cartCountEl.textContent = `${cart.length} ${cart.length === 1 ? "item" : "items"}`;
+          const total = cart.reduce((sum, it) => sum + (parseFloat(it.price) || 0), 0);
+          cartTotalEl.textContent = `$${total.toFixed(2)}`;
+
+          cartItemsEl.innerHTML = "";
+          if (cart.length === 0) {
+            cartItemsEl.innerHTML = '<p class="empty-cart">Your cart is empty</p>';
+            return;
+          }
+
+          cart.forEach((item, idx) => {
+            const div = document.createElement("div");
+            div.className = "cart-item";
+            div.innerHTML = `
+              <div class="cart-item-details">
+                <strong>${escapeHtml(item.service)}</strong><br/>
+                <small>${item.duration} hrs</small>
+              </div>
+              <div class="cart-item-price">
+                <span>$${parseFloat(item.price).toFixed(2)}</span>
+                <button class="btn remove-item" data-index="${idx}">×</button>
+              </div>
+            `;
+            cartItemsEl.appendChild(div);
+          });
+
+          // remove handlers
+          cartItemsEl.querySelectorAll(".remove-item").forEach(btn => {
+            btn.addEventListener("click", function () {
+              const i = parseInt(this.getAttribute("data-index"), 10);
+              if (!isNaN(i)) {
+                cart.splice(i, 1);
+                updateCartUI();
+              }
+            });
+          });
+        }
+
+        // escapeHtml helper
+        function escapeHtml(s) {
+          return String(s).replace(/[&<>"']/g, function(m){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]; });
+        }
+
+        // Add to cart: read data-service-id
+        document.querySelectorAll(".add-to-cart").forEach((button) => {
+          button.addEventListener("click", function () {
+            const serviceIdRaw = this.getAttribute("data-service-id");
+            const serviceId = serviceIdRaw ? parseInt(serviceIdRaw, 10) : null;
+            const service = this.getAttribute("data-service");
+            const price = parseFloat(this.getAttribute("data-price")) || 0;
+            const duration = parseFloat(this.getAttribute("data-duration")) || 0;
+
+            cart.push({
+              service_id: serviceId,
+              service: service,
+              price: price,
+              duration: duration
+            });
+            updateCartUI();
+          });
+        });
+
+        // Cart open/close
+        viewCartBtn.addEventListener("click", function () {
+          cartPanel.style.display = "block";
+          cartPanel.setAttribute("aria-hidden", "false");
+        });
+        closeCartBtn.addEventListener("click", function () {
+          cartPanel.style.display = "none";
+          cartPanel.setAttribute("aria-hidden", "true");
+        });
+
+        // Checkout: same as form submit — we will reuse the form submit flow
+        checkoutNowBtn.addEventListener("click", function () {
+          // Pre-fill alerts if cart empty
+          if (cart.length === 0) {
+            alert("Your cart is empty. Please add services first.");
+            return;
+          }
+          // Scroll to form to fill contact details
+          document.getElementById('inputName').scrollIntoView({behavior: 'smooth'});
+        });
+
+        // Submit booking (form)
+        contactForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // collect inputs
+          const name = document.getElementById("user_name").value.trim();
+          const email = document.getElementById("user_email").value.trim();
+          const phone = document.getElementById("user_phone").value.trim();
+          const interested = document.getElementById("interested_in").value.trim();
+          const address = document.getElementById("address").value.trim();
+          const preferred_contact_time = document.getElementById("preferred_contact_time").value.trim();
+          const notes = document.getElementById("notes").value.trim();
+
+          if (!name || !email) {
+            alert("Please provide name and email.");
+            return;
+          }
+          if (cart.length === 0) {
+            alert("Please add at least one service before booking.");
+            return;
+          }
+
+          const payload = {
+            name: name,
+            email: email,
+            phone: phone,
+            interested: interested,
+            address: address,
+            preferred_contact_time: preferred_contact_time,
+            notes: notes,
+            cart: cart
+          };
+          // POST as JSON to your PHP endpoint
+          fetch('../backend/submit_booking.php', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          })
+          .then(async res => {
+            const text = await res.text();
+            try {
+              return JSON.parse(text);
+            } catch (err) {
+              throw new Error(text || 'Server error');
+            }
+          })
+          .then(data => {
+            if (data.success) {
+              alert("Booking submitted! Booking ID: " + data.booking_id);
+              // clear cart and form
+              cart = [];
+              updateCartUI();
+              contactForm.reset();
+              cartPanel.style.display = "none";
+            } else {
+              throw new Error(data.message || 'Booking failed');
+            }
+          })
+          .catch(err => {
+            console.error(err);
+            alert("Error submitting booking: " + (err.message || err));
+          });
+        });
+
+        // initialize
+        updateCartUI();
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,272 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #fffaf9; /* Soft off-white background */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header with Typewriter Effect */
+header {
+    background-color: #ffcccc; /* Light pink header */
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #ff6666; /* Coral pink for brand pop */
+    overflow: hidden; /* Ensures the text is hidden until animated */
+    white-space: nowrap; /* Keeps text on one line */
+    margin: 0 auto; /* Centering */
+    letter-spacing: .15em; /* Adds spacing for style */
+    animation: 
+        typing 3.5s steps(40, end),
+        blink-caret 0.75s step-end infinite;
+}
+
+/* Typewriter Animation */
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent; }
+    50% { border-color: #ff6666; }
+}
+
+/* Form and Table Container */
+.booking-form, .dashboard-container {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.booking-form h2, .dashboard-container h2 {
+    color: #ff6666;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Form Styles */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, select, textarea, button {
+    padding: 10px;
+    border: 1px solid #ff9999; /* Light pink border */
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #ff6666;
+    box-shadow: 0 0 5px rgba(255, 102, 102, 0.5);
+}
+
+button {
+    background-color: #ff6666; /* Coral pink button */
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #ff4d4d; /* Darker pink on hover */
+}
+
+#message {
+    color: #ff4d4d;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ffcccc;
+}
+
+th {
+    background-color: #ffcccc; /* Light pink header */
+    color: #333;
+}
+
+td form {
+    display: inline-flex;
+    gap: 5px;
+}
+
+select {
+    flex-grow: 1;
+    padding: 8px 12px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    background: #f8f8f8;
+    color: #333;
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+    margin: 4px 0;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+
+select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 2px rgba(0,123,255,0.15);
+}
+
+select option {
+    background: #fff;
+    color: #333;
+    padding: 6px 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .booking-form, .dashboard-container {
+        width: 90%;
+        padding: 15px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    th, td {
+        min-width: 120px;
+        font-size: 0.9rem;
+    }
+
+    input, select, textarea, button {
+        font-size: 0.9rem;
+        padding: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .booking-form h2, .dashboard-container h2 {
+        font-size: 1.2rem;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+/* Additional Styling for Dashboard */
+.dashboard-container ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.dashboard-container ul li {
+    background: #fffaf9;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    border: 1px solid #ffcccc;
+}
+
+a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #ff6666;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #ff4d4d;
+}
+/* The page is responsive. 
+    It uses media queries for screens below 768px and 480px, 
+    adjusting font sizes, container widths, table layout, and button width for smaller devices.
+    The design adapts well for mobile and tablet screens. */
+    /* For index.php: booking form and general layout */
+@media (max-width: 600px) {
+    .booking-form {
+        padding: 10px;
+        width: 98%;
+        box-shadow: none;
+        border-radius: 0;
+    }
+    form {
+        gap: 10px;
+    }
+    input, select, textarea, button {
+        font-size: 0.95rem;
+        padding: 7px;
+    }
+    h1, .booking-form h2 {
+        font-size: 1.1rem;
+    }
+}
+
+/* For admin_dashboard.php: dashboard table and list */
+@media (max-width: 600px) {
+    .dashboard-container {
+        padding: 10px;
+        width: 98%;
+        box-shadow: none;
+        border-radius: 0;
+    }
+    table, th, td {
+        font-size: 0.85rem;
+    }
+    th, td {
+        padding: 8px;
+        min-width: 100px;
+    }
+    .dashboard-container ul li {
+        font-size: 0.95rem;
+        padding: 8px;
+    }
+}
+
+/* For very small screens */
+@media (max-width: 400px) {
+    h1 {
+        font-size: 1rem;
+    }
+    .booking-form h2, .dashboard-container h2 {
+        font-size: 1rem;
+    }
+    button {
+        font-size: 0.9rem;
+        padding: 6px;
+    }
+}
